@@ -1136,3 +1136,49 @@ body.lock { overflow: hidden; }
   .mega { grid-template-columns: 290px 1fr; }
   .mg-feat { display: none; }
 }
+
+/* ---------- About: career, education, registration, publications, location ---------- */
+.prof-grid, .loc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+.prof-photo, .loc-photo { border-radius: 32px; overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 3 / 2; background: #e6edf4; }
+.prof-photo img, .loc-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ctl { list-style: none; margin: 28px 0 0; padding: 0 0 0 22px; border-left: 2px solid rgba(14, 116, 144, .2); display: grid; gap: 22px; }
+.ctl li { position: relative; }
+.ctl li::before { content: ''; position: absolute; left: -29px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--grad); box-shadow: 0 0 0 4px rgba(56, 189, 248, .18); }
+.ctl-yr { display: inline-block; font: 600 12.5px/1 var(--head); letter-spacing: .04em; text-transform: uppercase; color: var(--secondary); }
+.ctl b { display: block; margin-top: 6px; font: 600 17px/1.35 var(--head); color: var(--primary); }
+.ctl small { display: block; margin-top: 2px; color: var(--muted); font-size: 14.5px; }
+.edu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.edu { position: relative; padding: 24px; border-radius: 22px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.edu-yr { font: 600 13px/1 var(--head); color: var(--secondary); }
+.edu h3 { margin-top: 12px; font: 600 18px/1.3 var(--head); color: var(--primary); }
+.edu p { margin-top: 8px; color: var(--muted); font-size: 14.5px; }
+.edu-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 6px 12px; border-radius: 999px; background: rgba(245, 158, 11, .12); color: #92400e; font: 600 12.5px/1 var(--head); }
+.edu-badge .ico { width: 15px; height: 15px; }
+.reg-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
+.reg-card { display: inline-flex; align-items: center; gap: 16px; margin-top: 26px; padding: 18px 24px 18px 18px; border-radius: 22px; background: #fff; box-shadow: var(--shadow); }
+.reg-card .t-ic { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: rgba(14, 116, 144, .1); color: var(--secondary); }
+.reg-card small { display: block; color: var(--muted); font-size: 13px; }
+.reg-card b { font: 600 26px/1.1 var(--head); color: var(--primary); letter-spacing: .02em; }
+.mem { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.mem li { display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.mem .ico { color: var(--secondary); flex: none; margin-top: 2px; }
+.mem b { display: block; font: 600 15.5px/1.35 var(--head); color: var(--primary); }
+.mem small { color: var(--muted); font-size: 13.5px; }
+.pubs { margin: 0; padding-left: 22px; display: grid; gap: 12px; font-size: 14.5px; line-height: 1.55; }
+.pubs em { color: var(--text); font-style: italic; }
+.beyond { margin-top: 28px; padding: 20px 22px; border-radius: 20px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
+.beyond h3 { font: 600 16px/1.3 var(--head); color: var(--primary); }
+.beyond p { margin-top: 8px; color: var(--muted); font-size: 14.5px; }
+@media (max-width: 960px) {
+  .prof-grid, .loc-grid, .reg-grid { grid-template-columns: 1fr; }
+  .edu-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .edu-grid { grid-template-columns: 1fr; }
+  .reg-card { display: flex; }
+}
+.loc-line { display: flex; gap: 12px; align-items: flex-start; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.loc-line .ico { color: var(--secondary); flex: none; margin-top: 2px; }
+.loc-line b { display: block; font: 600 15px/1.35 var(--head); color: var(--primary); }
+.loc-line small { color: var(--muted); font-size: 13.5px; }
+.loc-line a { color: var(--secondary); font-weight: 500; }
