@@ -78,7 +78,7 @@ require __DIR__ . '/../includes/bootstrap.php';
       </div>
     </div>
     <aside class="doc-card" data-reveal="flip" data-tilt><span class="glare"></span>
-      <div class="doc-av"><img src="../assets/img/dr-sachin.webp" alt="" data-fallback><span>SG</span></div>
+      <div class="doc-av"><img src="../assets/img/dr-sachin-avatar.webp" alt="" data-fallback><span>SG</span></div>
       <b>Dr Sachin G R</b><small>MS, MCh (Neurosurgery) · Senior Neurosurgeon</small>
       <ul><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Trained at PGIMER Chandigarh</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Skull base fellowship, Osaka</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Paediatric neurosurgery, SickKids Toronto</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>15+ years of brain surgery</li></ul>
       <a class="btn btn--primary" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-calendar"/></svg>Book appointment</a>
