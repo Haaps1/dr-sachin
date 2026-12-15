@@ -17,14 +17,14 @@ require __DIR__ . '/includes/bootstrap.php';
 <meta property="og:description" content="Dr Sachin G R: PGIMER Chandigarh-trained neurosurgeon with 15+ years of experience, skull base fellowship in Osaka and paediatric neurosurgery at SickKids Toronto. Consultant neurosurgeon, Apollo Hospitals, Bannerghatta Road, Bengaluru.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://drsachinneurocare.com/about.html">
-<meta property="og:image" content="https://drsachinneurocare.com/assets/img/dr-sachin-blazer.webp">
+<meta property="og:image" content="https://drsachinneurocare.com/assets/img/dr-sachin-blazer.webp?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://drsachinneurocare.com/about.html">
 <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/logo-mark.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">
@@ -45,7 +45,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <path d="M72 78c-6-22 12-36 28-36s34 14 28 36c-2 10-10 14-18 12-5 5-15 5-20 0-8 2-16-2-18-12Z" fill="rgba(56,189,248,.2)" stroke="#38BDF8" stroke-width="1.4"/>
 <path d="M100 44v48M82 60c6 4 4 12 12 13M118 60c-6 4-4 12-12 13M80 80c7-1 10 6 17 4M120 80c-7-1-10 6-17 4" fill="none" stroke="#bae6fd" stroke-width="1.1" opacity=".8"/>
 <path d="M100 138v102" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="2 5"/></svg></div>
-      <img src="assets/img/dr-sachin-whitecoat.webp" alt="Dr Sachin G R in his white coat" width="1200" height="1500" data-fallback>
+      <img src="assets/img/dr-sachin-whitecoat.webp?v=2" alt="Dr Sachin G R in his white coat" width="1200" height="1500" data-fallback>
       <div class="tag"><b><span data-count="15">15</span>+</b><span>years of brain &amp; spine<br>surgical experience</span></div>
     </div>
     <div>
@@ -84,7 +84,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <section class="section" id="career">
   <div class="wrap prof-grid">
     <div class="prof-photo" data-reveal="focus">
-      <img src="assets/img/dr-sachin-blazer.webp" alt="Dr Sachin G R standing with arms crossed" width="1600" height="1066" loading="lazy">
+      <img src="assets/img/dr-sachin-blazer.webp?v=2" alt="Dr Sachin G R standing with arms crossed" width="1600" height="1066" loading="lazy">
     </div>
     <div>
       <span class="eyebrow">Career and experience</span>
@@ -181,7 +181,7 @@ require __DIR__ . '/includes/bootstrap.php';
 
 <section class="section" id="consult">
   <div class="wrap loc-grid">
-    <div class="loc-photo" data-reveal="focus"><img src="assets/img/dr-sachin-clinic.webp" alt="Dr Sachin G R in his consultation room" width="1600" height="1066" loading="lazy"></div>
+    <div class="loc-photo" data-reveal="focus"><img src="assets/img/dr-sachin-clinic.webp?v=2" alt="Dr Sachin G R in his consultation room" width="1600" height="1066" loading="lazy"></div>
     <div>
       <span class="eyebrow">Where to consult</span>
       <h2 class="h2" data-split>Apollo Hospitals, <em>Bannerghatta Road.</em></h2>

@@ -13,7 +13,7 @@ http_response_code(404);
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/assets/img/logo-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">

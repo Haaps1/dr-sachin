@@ -23,6 +23,6 @@
     <div class="footer-bottom"><span>© <span data-year><?= date('Y') ?></span> Dr Sachin G R. All rights reserved.</span><span>Information on this site is educational and not a substitute for medical advice. <a href="<?= $base ?>privacy-policy.html">Privacy Policy</a></span></div>
   </div>
 </footer>
-<script src="<?= $base ?>assets/js/main.js" defer></script>
+<script src="<?= $base ?>assets/js/main.js?v=20261215" defer></script>
 </body>
 </html>

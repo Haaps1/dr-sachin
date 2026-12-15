@@ -24,7 +24,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <link rel="apple-touch-icon" href="../assets/img/logo-mark.svg">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261215">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": "Brain Tumor Surgery", "about": {"@type": "MedicalCondition", "name": "Brain tumour"}, "mainEntity": {"@type": "MedicalProcedure", "name": "Brain tumour surgery", "procedureType": "https://schema.org/SurgicalProcedure", "description": "Brain tumour surgery aims to remove as much of the tumour as is safely possible while protecting speech, movement and memory. Every operation is planned on advanced MRI so the route to the tumour avoids critical brain areas."}}</script>
 <link rel="preload" href="../assets/img/hero-brain-tumor-surgery.webp" as="image" fetchpriority="high">
 </head>
@@ -78,7 +78,7 @@ require __DIR__ . '/../includes/bootstrap.php';
       </div>
     </div>
     <aside class="doc-card" data-reveal="flip" data-tilt><span class="glare"></span>
-      <div class="doc-av"><img src="../assets/img/dr-sachin-avatar.webp" alt="" data-fallback><span>SG</span></div>
+      <div class="doc-av"><img src="../assets/img/dr-sachin-avatar.webp?v=2" alt="" data-fallback><span>SG</span></div>
       <b>Dr Sachin G R</b><small>MS, MCh (Neurosurgery) · Senior Neurosurgeon</small>
       <ul><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Trained at PGIMER Chandigarh</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Skull base fellowship, Osaka</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Paediatric neurosurgery, SickKids Toronto</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>15+ years of brain surgery</li></ul>
       <a class="btn btn--primary" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-calendar"/></svg>Book appointment</a>
