@@ -2,6 +2,7 @@
 /* Loaded at the top of every page: settings, menu highlighting and the Coming Soon switch. */
 if (!defined('SITE_ROOT')) define('SITE_ROOT', dirname(__DIR__));
 require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/locations.php';
 
 /* Marks the current menu item ($active is set at the top of each page). */
 function cur($key) {

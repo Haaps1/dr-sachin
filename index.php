@@ -24,7 +24,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <link rel="apple-touch-icon" href="assets/img/logo-mark.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=20261215">
+<link rel="stylesheet" href="assets/css/style.css?v=20261216">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Physician", "name": "Dr Sachin G R", "url": "https://drsachinneurocare.com/", "image": "https://drsachinneurocare.com/assets/img/dr-sachin-whitecoat.webp?v=2", "description": "Senior neurosurgeon specialising in brain and spine surgery, minimally invasive and endoscopic spine surgery, skull base and paediatric neurosurgery.", "medicalSpecialty": ["Neurosurgery", "Spine Surgery"], "telephone": "+91-99142-08940", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Postgraduate Institute of Medical Education and Research, Chandigarh"}, {"@type": "CollegeOrUniversity", "name": "Karnataka Institute of Medical Sciences, Hubli"}, {"@type": "CollegeOrUniversity", "name": "Vijayanagara Institute of Medical Sciences, Bellary"}], "hospitalAffiliation": {"@type": "Hospital", "name": "Apollo Hospitals, Bannerghatta Road", "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN"}}, "memberOf": [{"@type": "Organization", "name": "Neurological Society of India"}, {"@type": "Organization", "name": "Neurological Surgeons' Society of India"}, {"@type": "Organization", "name": "Skull Base Surgery Society of India"}], "knowsAbout": ["Brain tumor surgery", "Skull base surgery", "Minimally invasive spine surgery", "Endoscopic spine surgery", "Pediatric neurosurgery"]}</script>
 <link rel="preload" href="assets/img/hero-brain.webp" as="image" fetchpriority="high">
 </head>
@@ -81,6 +81,15 @@ require __DIR__ . '/includes/bootstrap.php';
       <ul class="doc-list" data-stagger><li data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-check"/></svg><span><b>Skull base fellowship</b><small>Osaka, Japan</small></span></li><li data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-check"/></svg><span><b>Neuroendoscopy fellowship</b><small>India</small></span></li><li data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-check"/></svg><span><b>Paediatric neurosurgery</b><small>SickKids, Toronto</small></span></li><li data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-check"/></svg><span><b>Minimally invasive spine</b><small>Special interest</small></span></li></ul>
       <div class="hero-actions"><a class="btn btn--primary" href="about.html"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-user"/></svg>Know more</a><a class="btn btn--line" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Book appointment</a></div>
     </div>
+  </div>
+</section>
+<section class="section soft locs-sec" id="timings">
+  <div class="wrap">
+    <div class="head-row">
+      <div><span class="eyebrow">Consultation timings</span><h2 class="h2" data-split>Where and when <em>to meet Dr Sachin.</em></h2></div>
+      <p class="lead" data-reveal="focus">Book online with the hospital, or call to confirm a slot before you travel.</p>
+    </div>
+    <div class="locs" data-stagger><?= location_cards('') ?></div>
   </div>
 </section>
 <section class="section specs-sec" id="specialities">

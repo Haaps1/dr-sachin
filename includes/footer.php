@@ -18,11 +18,12 @@
         <li><a href="tel:+919914208940" data-phone>Call · 99142 08940</a></li>
         <li><a href="https://wa.me/919914208940" data-wa target="_blank" rel="noopener">WhatsApp · 99142 08940</a></li>
         <li><a href="mailto:care@drsachinneurocare.com" data-email="text">care@drsachinneurocare.com</a></li>
-        <li>Mon to Sat · 10:00 am to 6:00 pm</li></ul></div>
+        <?= location_footer_items() ?></ul>
+        <?= social_links($base, 'social social--foot') ?></div>
     </div>
     <div class="footer-bottom"><span>© <span data-year><?= date('Y') ?></span> Dr Sachin G R. All rights reserved.</span><span>Information on this site is educational and not a substitute for medical advice. <a href="<?= $base ?>privacy-policy.html">Privacy Policy</a></span></div>
   </div>
 </footer>
-<script src="<?= $base ?>assets/js/main.js?v=20261215" defer></script>
+<script src="<?= $base ?>assets/js/main.js?v=20261216" defer></script>
 </body>
 </html>
