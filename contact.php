@@ -9,12 +9,12 @@ require __DIR__ . '/includes/bootstrap.php';
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact Dr Sachin G R · Book a Neurosurgery Consultation</title>
-<meta name="description" content="Call or WhatsApp Dr Sachin G R on 99142 08940 to book a brain or spine consultation or share your MRI for an opinion.">
+<meta name="description" content="Call or WhatsApp Dr Sachin G R on 91487 68940 to book a brain or spine consultation or share your MRI for an opinion.">
 <meta name="theme-color" content="#0B1F3A">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="Contact Dr Sachin G R · Book a Neurosurgery Consultation">
-<meta property="og:description" content="Call or WhatsApp Dr Sachin G R on 99142 08940 to book a brain or spine consultation or share your MRI for an opinion.">
+<meta property="og:description" content="Call or WhatsApp Dr Sachin G R on 91487 68940 to book a brain or spine consultation or share your MRI for an opinion.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://drsachinneurocare.com/contact.html">
 <meta property="og:image" content="https://drsachinneurocare.com/assets/img/hero-brain.webp">
@@ -24,7 +24,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <link rel="apple-touch-icon" href="assets/img/logo-mark.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=20261216">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">
@@ -40,8 +40,8 @@ require __DIR__ . '/includes/bootstrap.php';
   <div class="wrap contact-grid">
     <div>
       <div class="c-tiles" data-stagger>
-        <a class="c-tile" href="tel:+919914208940" data-phone data-tilt data-reveal="flip"><span class="glare"></span><span class="t-ic"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg></span><span><small>Call for appointments</small><b>99142 08940</b></span><span class="t-go"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></span></a>
-        <a class="c-tile wa" href="https://wa.me/919914208940" data-wa="Hello Dr Sachin, I would like to book a consultation." target="_blank" rel="noopener" data-tilt data-reveal="flip"><span class="glare"></span><span class="t-ic"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-chat"/></svg></span><span><small>WhatsApp: share reports &amp; MRI</small><b>99142 08940</b></span><span class="t-go"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></span></a>
+        <a class="c-tile" href="tel:+919148768940" data-phone data-tilt data-reveal="flip"><span class="glare"></span><span class="t-ic"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg></span><span><small>Call for appointments</small><b>91487 68940</b></span><span class="t-go"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></span></a>
+        <a class="c-tile wa" href="https://wa.me/919148768940" data-wa="Hello Dr Sachin, I would like to book a consultation." target="_blank" rel="noopener" data-tilt data-reveal="flip"><span class="glare"></span><span class="t-ic"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-chat"/></svg></span><span><small>WhatsApp: share reports &amp; MRI</small><b>91487 68940</b></span><span class="t-go"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></span></a>
         <a class="c-tile" href="mailto:care@drsachinneurocare.com" data-email data-tilt data-reveal="flip"><span class="glare"></span><span class="t-ic"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-mail"/></svg></span><span><small>Email</small><b data-email-text>care@drsachinneurocare.com</b></span><span class="t-go"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></span></a>
       </div>
       <div class="hours" data-reveal="scan">

@@ -1,9 +1,9 @@
 /* Dr Sachin G R — shared interactions.
    Contact details live here; the same values are in the HTML as a no-JS fallback. */
 window.SITE = {
-  phone: '99142 08940',
-  phoneIntl: '+919914208940',
-  whatsapp: '919914208940',
+  phone: '91487 68940',
+  phoneIntl: '+919148768940',
+  whatsapp: '919148768940',
   email: 'care@drsachinneurocare.com' // placeholder — replace with the real address
 };
 

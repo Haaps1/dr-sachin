@@ -24,7 +24,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <link rel="apple-touch-icon" href="../assets/img/logo-mark.svg">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=20261216">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261217">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": "Brain Tumor Surgery", "about": {"@type": "MedicalCondition", "name": "Brain tumour"}, "mainEntity": {"@type": "MedicalProcedure", "name": "Brain tumour surgery", "procedureType": "https://schema.org/SurgicalProcedure", "description": "Brain tumour surgery aims to remove as much of the tumour as is safely possible while protecting speech, movement and memory. Every operation is planned on advanced MRI so the route to the tumour avoids critical brain areas."}}</script>
 <link rel="preload" href="../assets/img/hero-brain-tumor-surgery.webp" as="image" fetchpriority="high">
 </head>
@@ -40,8 +40,8 @@ require __DIR__ . '/../includes/bootstrap.php';
       <h1 class="h1 t-h1" data-split>Brain Tumor <em>Surgery</em></h1>
       <p class="hero-sub" data-reveal="focus" style="--d:.4s">Safe, maximal removal of brain tumours while protecting speech, movement and memory, using neuronavigation, awake brain mapping and endoscopic techniques.</p>
       <div class="hero-actions" data-reveal="focus" style="--d:.55s">
-        <a class="btn btn--glow" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-phone"/></svg>Book a consultation</a>
-        <a class="btn btn--ghost" href="https://wa.me/919914208940" data-wa="Hello Dr Sachin, I would like to consult about brain tumour surgery." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Share MRI on WhatsApp</a>
+        <a class="btn btn--glow" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-phone"/></svg>Book a consultation</a>
+        <a class="btn btn--ghost" href="https://wa.me/919148768940" data-wa="Hello Dr Sachin, I would like to consult about brain tumour surgery." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Share MRI on WhatsApp</a>
       </div>
       <div class="creds" data-stagger><span class="cred" data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Neuronavigation</span><span class="cred" data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Operating microscope</span><span class="cred" data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Awake craniotomy</span><span class="cred" data-reveal="focus"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Intra-op monitoring</span></div>
     </div>
@@ -81,7 +81,7 @@ require __DIR__ . '/../includes/bootstrap.php';
       <div class="doc-av"><img src="../assets/img/dr-sachin-avatar.webp?v=2" alt="" data-fallback><span>SG</span></div>
       <b>Dr Sachin G R</b><small>MS, MCh (Neurosurgery) · Senior Neurosurgeon</small>
       <ul><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Trained at PGIMER Chandigarh</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Skull base fellowship, Osaka</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>Paediatric neurosurgery, SickKids Toronto</li><li><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-check"/></svg>15+ years of brain surgery</li></ul>
-      <a class="btn btn--primary" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-calendar"/></svg>Book appointment</a>
+      <a class="btn btn--primary" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-calendar"/></svg>Book appointment</a>
     </aside>
   </div>
 </section>
@@ -152,7 +152,7 @@ require __DIR__ . '/../includes/bootstrap.php';
   <div class="wrap faq-wrap">
     <div><span class="eyebrow">FAQs</span><h2 class="h2" data-split>Brain tumour <em>questions.</em></h2>
       <p class="lead" data-reveal="focus">Every case is different. Your own questions are answered in detail at your consultation.</p>
-      <div class="hero-actions"><a class="btn btn--primary" href="https://wa.me/919914208940" data-wa="Hello Dr Sachin, I would like to consult about brain tumour surgery." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Ask on WhatsApp</a></div></div>
+      <div class="hero-actions"><a class="btn btn--primary" href="https://wa.me/919148768940" data-wa="Hello Dr Sachin, I would like to consult about brain tumour surgery." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Ask on WhatsApp</a></div></div>
     <div class="faq" data-stagger><details data-reveal="flip"><summary>Is every brain tumour cancer?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>No. Many brain tumours, such as most meningiomas, pituitary adenomas and acoustic neuromas, are benign. Benign tumours can still cause problems because of where they are, so they may still need treatment.</p></div></details><details data-reveal="flip"><summary>Is brain tumour surgery safe?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>With neuronavigation, the operating microscope, awake mapping and nerve monitoring, brain surgery is far safer than before. Your individual risks depend on the tumour's size and location and are explained in detail before any decision.</p></div></details><details data-reveal="flip"><summary>Will my whole head be shaved?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>No. Usually only a narrow strip of hair along the incision is trimmed, and the scar is hidden once the hair grows back.</p></div></details><details data-reveal="flip"><summary>Is awake brain surgery painful?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>No. The scalp is numbed and the brain itself does not feel pain. You are given sedation and kept comfortable, and are only fully awake for the mapping part.</p></div></details><details data-reveal="flip"><summary>How long will I stay in hospital?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>Most patients go home in 3-7 days, depending on the tumour and the operation.</p></div></details><details data-reveal="flip"><summary>Will the tumour come back?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>Many benign tumours are cured by complete removal. Some tumours can recur, which is why regular follow-up MRI scans are part of your care.</p></div></details><details data-reveal="flip"><summary>Will I need radiation or chemotherapy?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>It depends on the final tissue diagnosis. The biopsy and molecular results guide whether further treatment is needed.</p></div></details><details data-reveal="flip"><summary>When can I return to work and drive?<i><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-plus"/></svg></i></summary><div class="ans"><p>Desk work is often possible in 4-6 weeks. Driving depends on the tumour and whether you have had seizures, and is only allowed once you are cleared.</p></div></details></div>
   </div>
 </section>
@@ -164,8 +164,8 @@ require __DIR__ . '/../includes/bootstrap.php';
         <h2 class="h2">Talk to Dr Sachin about your brain tumour.</h2>
         <p>Share your MRI and reports for a clear, honest opinion on the best next step, whether that is surgery, other treatment or careful monitoring.</p>
         <div class="hero-actions">
-          <a class="btn btn--glow" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-phone"/></svg>Call 99142 08940</a>
-          <a class="btn btn--ghost" href="https://wa.me/919914208940" data-wa="Hello Dr Sachin, I would like to share my reports for an opinion." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Send reports on WhatsApp</a>
+          <a class="btn btn--glow" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-phone"/></svg>Call 91487 68940</a>
+          <a class="btn btn--ghost" href="https://wa.me/919148768940" data-wa="Hello Dr Sachin, I would like to share my reports for an opinion." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-chat"/></svg>Send reports on WhatsApp</a>
         </div>
       </div>
     </div>

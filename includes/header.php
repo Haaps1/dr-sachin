@@ -8,8 +8,8 @@
     <nav class="nav" aria-label="Main"><a href="/"<?= cur('home') ?>>Home</a><a href="<?= $base ?>about.html"<?= cur('about') ?>>About</a><div class="nav-dd"><a href="/#specialities" class="dd-toggle" aria-haspopup="true" aria-expanded="false"<?= cur('treatments') ?>>Treatments<svg class="ico dd-car" aria-hidden="true"><use href="<?= $base ?>assets/img/icons.svg#i-arrow"/></svg></a><?php include __DIR__ . '/mega.php'; ?></div><a href="<?= $base ?>contact.html"<?= cur('contact') ?>>Contact</a></nav>
     <div class="header-cta">
       <?= social_links($base, 'social social--head') ?>
-      <a class="btn btn--glow" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="<?= $base ?>assets/img/icons.svg#i-phone"/></svg>99142 08940</a>
-      <a class="icon-btn header-call-m" href="tel:+919914208940" data-phone aria-label="Call Dr Sachin"><svg class="ico" aria-hidden="true"><use href="<?= $base ?>assets/img/icons.svg#i-phone"/></svg></a>
+      <a class="btn btn--glow" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="<?= $base ?>assets/img/icons.svg#i-phone"/></svg>91487 68940</a>
+      <a class="icon-btn header-call-m" href="tel:+919148768940" data-phone aria-label="Call Dr Sachin"><svg class="ico" aria-hidden="true"><use href="<?= $base ?>assets/img/icons.svg#i-phone"/></svg></a>
     </div>
   </div>
 </header>

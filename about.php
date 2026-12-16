@@ -24,7 +24,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <link rel="apple-touch-icon" href="assets/img/logo-mark.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=20261216">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">
@@ -188,7 +188,7 @@ require __DIR__ . '/includes/bootstrap.php';
       <p class="lead" data-reveal="focus">Dr Sachin sees patients at Apollo Hospitals, Bannerghatta Road, Bengaluru. Please call or WhatsApp to confirm your appointment before travelling.</p>
       <div class="hero-actions">
         <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&amp;query=Apollo+Hospitals+Bannerghatta+Road+Bengaluru" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-ur"/></svg>Get directions</a>
-        <a class="btn btn--line" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Call 99142 08940</a>
+        <a class="btn btn--line" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Call 91487 68940</a>
       </div>
       <div class="beyond" data-reveal="flip">
         <h3>Beyond medicine</h3>
@@ -214,8 +214,8 @@ require __DIR__ . '/includes/bootstrap.php';
         <h2 class="h2">Meet Dr Sachin in person.</h2>
         <p>Book a consultation to discuss your symptoms, scans and options, with time for every question.</p>
         <div class="hero-actions">
-          <a class="btn btn--glow" href="tel:+919914208940" data-phone><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Call 99142 08940</a>
-          <a class="btn btn--ghost" href="https://wa.me/919914208940" data-wa="Hello Dr Sachin, I would like to share my reports for an opinion." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-chat"/></svg>Send reports on WhatsApp</a>
+          <a class="btn btn--glow" href="tel:+919148768940" data-phone><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Call 91487 68940</a>
+          <a class="btn btn--ghost" href="https://wa.me/919148768940" data-wa="Hello Dr Sachin, I would like to share my reports for an opinion." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-chat"/></svg>Send reports on WhatsApp</a>
         </div>
       </div>
     </div>

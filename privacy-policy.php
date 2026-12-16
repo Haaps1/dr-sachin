@@ -17,7 +17,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <link rel="canonical" href="https://drsachinneurocare.com/privacy-policy.html">
 <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/css/style.css?v=20261216">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">
@@ -81,7 +81,7 @@ require __DIR__ . '/includes/bootstrap.php';
     <h2>12. Contact us</h2>
     <p>For any privacy question or request, contact Dr Sachin G R:</p>
     <ul>
-      <li>Phone / WhatsApp: <a href="tel:+919914208940" data-phone>99142 08940</a></li>
+      <li>Phone / WhatsApp: <a href="tel:+919148768940" data-phone>91487 68940</a></li>
       <li>Email: <a href="mailto:care@drsachinneurocare.com" data-email="text">care@drsachinneurocare.com</a></li>
     </ul>
   </div>

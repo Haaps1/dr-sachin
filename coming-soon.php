@@ -16,7 +16,7 @@ if (!defined('SHOW_COMING_SOON')) {
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/assets/img/logo-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261216">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261217">
 </head>
 <body class="cs-body">
 <main class="cs">
@@ -28,8 +28,8 @@ if (!defined('SHOW_COMING_SOON')) {
     <p class="cs-role">MS, MCh (Neurosurgery) · Brain &amp; Spine Surgery</p>
     <p class="cs-txt">Our new website is almost ready. For appointments or to share your MRI and CT reports, please call or message us on WhatsApp.</p>
     <div class="cs-actions">
-      <a class="btn btn--glow" href="tel:+919914208940"><svg class="ico" aria-hidden="true"><use href="/assets/img/icons.svg#i-phone"/></svg>Call 99142 08940</a>
-      <a class="btn btn--ghost" href="https://wa.me/919914208940" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="/assets/img/icons.svg#i-chat"/></svg>WhatsApp</a>
+      <a class="btn btn--glow" href="tel:+919148768940"><svg class="ico" aria-hidden="true"><use href="/assets/img/icons.svg#i-phone"/></svg>Call 91487 68940</a>
+      <a class="btn btn--ghost" href="https://wa.me/919148768940" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="/assets/img/icons.svg#i-chat"/></svg>WhatsApp</a>
     </div>
   </div>
 </main>
