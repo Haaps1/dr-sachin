@@ -46,7 +46,7 @@ require __DIR__ . '/includes/bootstrap.php';
       </div>
       <div class="hours" data-reveal="scan">
         <h3><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-clock"/></svg>Consultation hours</h3>
-        <ul><?= location_hours_list() ?><li><span>Sunday</span><b>By appointment</b></li></ul>
+        <ul><?= location_hours_list() ?><li><span>Sunday</span><b>Closed</b></li></ul>
         <p class="em">For head or spine injuries and sudden weakness, call immediately. Emergency care is available 24×7.</p>
         <p class="loc-line"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-home"/></svg><span><b>Apollo Hospitals, Bannerghatta Road</b><small>Bengaluru, Karnataka · <a href="https://www.google.com/maps/search/?api=1&amp;query=Apollo+Hospitals+Bannerghatta+Road+Bengaluru" target="_blank" rel="noopener">Get directions</a></small></span></p>
       </div>
