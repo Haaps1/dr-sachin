@@ -24,7 +24,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <link rel="apple-touch-icon" href="../assets/img/logo-mark.svg">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/style.css?v=20261217">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261218">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": "Brain Tumor Surgery", "about": {"@type": "MedicalCondition", "name": "Brain tumour"}, "mainEntity": {"@type": "MedicalProcedure", "name": "Brain tumour surgery", "procedureType": "https://schema.org/SurgicalProcedure", "description": "Brain tumour surgery aims to remove as much of the tumour as is safely possible while protecting speech, movement and memory. Every operation is planned on advanced MRI so the route to the tumour avoids critical brain areas."}}</script>
 <link rel="preload" href="../assets/img/hero-brain-tumor-surgery.webp" as="image" fetchpriority="high">
 </head>

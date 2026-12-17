@@ -11,7 +11,13 @@ function loc_e($s) { return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8'); 
 /* Image path if the file exists in assets/img/, else ''. */
 function loc_img($file) {
     if (!$file) return '';
-    return is_file(SITE_ROOT . '/assets/img/' . $file) ? $file : '';
+    if (is_file(SITE_ROOT . '/assets/img/' . $file)) return $file;
+    /* Same name with another image type also works (e.g. .jpg instead of .webp). */
+    $stem = pathinfo($file, PATHINFO_FILENAME);
+    foreach (['webp', 'jpg', 'jpeg', 'png', 'svg'] as $ext) {
+        if (is_file(SITE_ROOT . '/assets/img/' . $stem . '.' . $ext)) return $stem . '.' . $ext;
+    }
+    return '';
 }
 
 const SOCIAL_LABELS = ['facebook' => 'Facebook', 'instagram' => 'Instagram', 'youtube' => 'YouTube', 'linkedin' => 'LinkedIn'];
@@ -35,7 +41,7 @@ function location_cards($base) {
         $logo = loc_img($l['logo'] ?? '');
         $media = $photo
             ? '<img src="' . $base . 'assets/img/' . loc_e($photo) . '" alt="' . loc_e($l['name'] . ', ' . $l['area']) . '" width="480" height="320" loading="lazy">'
-            : '<span class="loc-ph"><svg class="ico" aria-hidden="true"><use href="' . $base . 'assets/img/icons.svg#i-building"/></svg></span>';
+            : '<span class="loc-ph"><svg class="ico" aria-hidden="true"><use href="' . $base . 'assets/img/icons.svg#i-building"/></svg><b>' . loc_e($l['name']) . '</b><small>' . loc_e($l['area']) . '</small></span>';
         $brand = $logo
             ? '<img class="loc-logo" src="' . $base . 'assets/img/' . loc_e($logo) . '" alt="' . loc_e($l['name']) . '" height="34" loading="lazy">'
             : '<span class="loc-brand">' . loc_e($l['name']) . '</span>';

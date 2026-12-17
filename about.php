@@ -24,7 +24,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <link rel="apple-touch-icon" href="assets/img/logo-mark.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=20261217">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218">
 </head>
 <?php include __DIR__ . '/includes/header.php'; ?>
 <main id="main">
