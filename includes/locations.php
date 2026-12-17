@@ -27,10 +27,13 @@ function social_links($base, $class = 'social') {
     $out = '';
     foreach (SOCIAL_LABELS as $key => $label) {
         $url = trim($SOCIAL[$key] ?? '');
-        if ($url === '') continue;
-        $out .= '<a href="' . loc_e($url) . '" target="_blank" rel="noopener" aria-label="Dr Sachin G R on ' . $label . '"><svg class="ico" aria-hidden="true"><use href="' . $base . 'assets/img/icons.svg#i-' . $key . '"/></svg></a>';
+        $icon = '<svg class="ico" aria-hidden="true"><use href="' . $base . 'assets/img/icons.svg#i-' . $key . '"/></svg>';
+        /* No link yet: show the icon, not clickable, until the link is added in config.php. */
+        $out .= $url === ''
+            ? '<span class="soon" title="' . $label . ' coming soon" aria-hidden="true">' . $icon . '</span>'
+            : '<a href="' . loc_e($url) . '" target="_blank" rel="noopener" aria-label="Dr Sachin G R on ' . $label . '">' . $icon . '</a>';
     }
-    return $out === '' ? '' : '<div class="' . $class . '">' . $out . '</div>';
+    return '<div class="' . $class . '">' . $out . '</div>';
 }
 
 /* Home page cards. */

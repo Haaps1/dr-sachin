@@ -16,7 +16,7 @@ if (!defined('SHOW_COMING_SOON')) {
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/assets/img/logo-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261218">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261219">
 </head>
 <body class="cs-body">
 <main class="cs">

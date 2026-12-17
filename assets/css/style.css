@@ -1227,3 +1227,8 @@ body.lock { overflow: hidden; }
 .loc-ph .ico { width: 54px; height: 54px; stroke-width: 1.3; opacity: .9; }
 .loc-ph b { color: #fff; font: 600 15px/1.25 var(--head); }
 .loc-ph small { color: #9fb4cf; font-size: 13px; }
+.social a, .social .soon { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: inherit; box-shadow: inset 0 0 0 1px currentColor; opacity: .75; }
+.social .soon { cursor: default; }
+.social--head .soon { color: var(--muted); }
+.header--dark:not(.is-solid) .social--head .soon { color: #b5c6dc; }
+.footer .social .soon { color: #9fb4cf; }
