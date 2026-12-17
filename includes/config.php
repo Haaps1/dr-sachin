@@ -20,6 +20,7 @@ define('SITE_URL', 'https://drsachinneurocare.com');
    - 'show'    true = visible on the website, false = hidden
    - 'days'    one row per schedule: 'Mon to Sat' => '9:00 am to 4:00 pm'
    - 'photo'   building photo in assets/img/ (leave '' to show an icon)
+   - 'photo_pos' which part of the photo to keep in view: '50% 50%' = centre
    - 'logo'    hospital logo in assets/img/ (leave '' to show the name as text)
    - 'book'    external booking page (opens in a new tab)
    ===================================================================== */
@@ -31,6 +32,7 @@ $LOCATIONS = [
         'address'   => '154/11, Bannerghatta Road, Opp. IIM-B, Bengaluru, Karnataka 560076',
         'days'      => ['Mon, Wed, Thu, Fri, Sat' => '4:00 pm to 6:00 pm'],
         'photo'     => 'location-apollo-bg-road.webp',
+        'photo_pos' => '50% 75%',
         'logo'      => 'apollo-logo.png',
         'book'      => 'https://www.apollohospitals.com/doctors/neurosurgeon/bangalore/dr-sachin-g-r',
         'book_text' => 'Book on Apollo',
@@ -45,6 +47,7 @@ $LOCATIONS = [
         'address'   => 'Sarjapur Road, Bengaluru, Karnataka',
         'days'      => ['Monday to Saturday' => '10:00 am to 3:00 pm'],
         'photo'     => 'location-apollo-sarjapur.webp',
+        'photo_pos' => '75% 30%',
         'logo'      => 'apollo-logo.png',
         'book'      => 'https://www.apollohospitals.com/doctors/neurosurgeon/bangalore/dr-sachin-g-r',
         'book_text' => 'Book on Apollo',

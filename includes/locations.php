@@ -40,7 +40,7 @@ function location_cards($base) {
         $photo = loc_img($l['photo'] ?? '');
         $logo = loc_img($l['logo'] ?? '');
         $media = $photo
-            ? '<img src="' . $base . 'assets/img/' . loc_e($photo) . '" alt="' . loc_e($l['name'] . ', ' . $l['area']) . '" width="480" height="320" loading="lazy">'
+            ? '<img src="' . $base . 'assets/img/' . loc_e($photo) . '" alt="' . loc_e($l['name'] . ', ' . $l['area']) . '" width="480" height="320" loading="lazy" style="object-position:' . loc_e($l['photo_pos'] ?? '50% 50%') . '">'
             : '<span class="loc-ph"><svg class="ico" aria-hidden="true"><use href="' . $base . 'assets/img/icons.svg#i-building"/></svg><b>' . loc_e($l['name']) . '</b><small>' . loc_e($l['area']) . '</small></span>';
         $brand = $logo
             ? '<img class="loc-logo" src="' . $base . 'assets/img/' . loc_e($logo) . '" alt="' . loc_e($l['name']) . '" height="34" loading="lazy">'
