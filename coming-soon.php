@@ -2,6 +2,7 @@
 /* Coming Soon page. Turned on/off in includes/config.php (COMING_SOON). */
 if (!defined('SHOW_COMING_SOON')) {
     require_once __DIR__ . '/includes/config.php';
+    require_once __DIR__ . '/includes/gtm.php';
     if (!COMING_SOON) { header('Location: /', true, 302); exit; }
     http_response_code(503);
     header('X-Robots-Tag: noindex, nofollow');
@@ -10,6 +11,7 @@ if (!defined('SHOW_COMING_SOON')) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Coming Soon | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="The website of Dr Sachin G R, senior neurosurgeon, is coming soon.">
@@ -19,6 +21,7 @@ if (!defined('SHOW_COMING_SOON')) {
 <link rel="stylesheet" href="/assets/css/style.css?v=20261219">
 </head>
 <body class="cs-body">
+<?= gtm_body() ?>
 <main class="cs">
   <div class="cs-img" aria-hidden="true"><img src="/assets/img/hero-brain.webp" alt="" width="1374" height="1145"></div>
   <div class="cs-card">

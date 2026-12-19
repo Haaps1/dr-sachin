@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pituitary Tumor Surgery in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="A pituitary tumour is a growth that develops in the pituitary gland, a small but vital gland located at the base of the brain. Despite its size, the…">

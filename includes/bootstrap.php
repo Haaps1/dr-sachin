@@ -3,6 +3,7 @@
 if (!defined('SITE_ROOT')) define('SITE_ROOT', dirname(__DIR__));
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/locations.php';
+require_once __DIR__ . '/gtm.php';
 
 /* Marks the current menu item ($active is set at the top of each page). */
 function cur($key) {

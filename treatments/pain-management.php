@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pain Management in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="Pain is the body&#x27;s natural warning signal that something is wrong. While acute pain usually improves as an injury heals, chronic pain can persist for…">

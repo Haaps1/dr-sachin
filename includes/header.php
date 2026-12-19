@@ -1,5 +1,6 @@
 <?php /* Site header: logo, main menu and Treatments dropdown. Shared by every page. */ ?>
 <body>
+<?= gtm_body() ?>
 <a class="skip" href="#main">Skip to content</a>
 <div class="top-progress" aria-hidden="true"></div>
 <header class="header header--dark">

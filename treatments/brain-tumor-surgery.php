@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Brain Tumor Surgery | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="Brain tumour surgery by Dr Sachin G R: types of brain tumours, symptoms, diagnosis, awake craniotomy, endoscopic and keyhole surgery, recovery and FAQs.">

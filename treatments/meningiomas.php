@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Meningioma Treatment in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="A meningioma is one of the most common types of primary brain tumours. Although many meningiomas are slow-growing and non-cancerous, they can still…">

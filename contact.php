@@ -7,6 +7,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact Dr Sachin G R · Book a Neurosurgery Consultation</title>
 <meta name="description" content="Call or WhatsApp Dr Sachin G R on 91487 68940 to book a brain or spine consultation or share your MRI for an opinion.">

@@ -7,6 +7,7 @@ require __DIR__ . '/includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="How the website of Dr Sachin G R, neurosurgeon, handles your personal and health information.">

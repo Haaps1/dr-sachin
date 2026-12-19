@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hydrocephalus Treatment in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="Hydrocephalus is a neurological condition caused by an abnormal accumulation of cerebrospinal fluid (CSF) within the ventricles of the brain. This…">

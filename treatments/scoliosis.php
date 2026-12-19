@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scoliosis Treatment in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="Scoliosis is a condition in which the spine develops an abnormal sideways curvature, often accompanied by rotation of the vertebrae. While mild…">

@@ -66,3 +66,11 @@ $SOCIAL = [
     'youtube'   => '',
     'linkedin'  => '',
 ];
+
+/* =====================================================================
+   GOOGLE TAG MANAGER
+   Paste only your container ID between the quotes, e.g. 'GTM-AB12CD3'.
+   Leave '' to switch GTM off. The full GTM code is added to every page
+   automatically (in <head> and right after <body>).
+   ===================================================================== */
+define('GTM_ID', '');

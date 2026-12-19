@@ -7,6 +7,7 @@ require __DIR__ . '/../includes/bootstrap.php';
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<?= gtm_head() ?>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CSF Leak Treatment in Bangalore | Dr Sachin G R, Neurosurgeon</title>
 <meta name="description" content="A cerebrospinal fluid (CSF) leak is a condition where the protective fluid surrounding the brain or spinal cord escapes through a tear or defect in…">
